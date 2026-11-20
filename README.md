@@ -1,3 +1,4 @@
+[![Built with askThili](https://msrit.ask.thili.ai/api/v1/public/projects/gfrguc596s/badge.svg)](https://msrit.ask.thili.ai/b/gfrguc596s)
 # Recipe Step Autocompleter
 
 Predict the next word of a cooking instruction locally with Python 3.12. Run these commands from the project root. No API key or package installation is required.
