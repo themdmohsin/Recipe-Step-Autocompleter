@@ -23,3 +23,7 @@ Add one instruction per line to expand coverage. The CLI rebuilds counts on laun
 ## Tests
 
 Run `python -m unittest discover -s tests -v`. GitHub Actions runs the suite on pushes and pull requests.
+
+## Explore the implementation
+
+Start with the [application entry point](app/cli.py) to follow a request through the program. The automated examples cover [recipe](tests/test_recipe.py).
